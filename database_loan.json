@@ -1,0 +1,109 @@
+{
+    "loans": [
+      {
+        "priority": 1,
+        "source": "Wells Fargo Kiran",
+        "source_details": "PURCHASES PROMOTIONAL RATE EXPIRES 06/26/26",
+        "total_loan": 8466,
+        "fees_paid": 0,
+        "net_received": 8466,
+        "loan_end_date": "2026-06-26",
+        "loan_months": 6,
+        "min_payment_till_end": 150
+      },
+      {
+        "priority": 2,
+        "source": "Wells Fargo Jeet",
+        "source_details": "Introductory Rate Expires Sep/06/26",
+        "total_loan": 5082,
+        "fees_paid": 0,
+        "net_received": 5082,
+        "loan_end_date": "2026-09-06",
+        "loan_months": 9,
+        "min_payment_till_end": 150
+      },
+      {
+        "priority": 3,
+        "source": "Citi Simply",
+        "source_details": "Introductory Rate Expires 09/03/26",
+        "total_loan": 12508,
+        "fees_paid": 257,
+        "net_received": 12250,
+        "loan_end_date": "2026-09-03",
+        "loan_months": 9,
+        "min_payment_till_end": 150
+      },
+      {
+        "priority": 4,
+        "source": "Personal Loan",
+        "source_details": "Manoj",
+        "total_loan": 10000,
+        "fees_paid": 0,
+        "net_received": 10000,
+        "loan_end_date": "2026-07-01",
+        "loan_months": 6,
+        "min_payment_till_end": 0
+      },
+      {
+        "priority": 5,
+        "source": "Personal Loan",
+        "source_details": "Saurabh",
+        "total_loan": 10000,
+        "fees_paid": 0,
+        "net_received": 10000,
+        "loan_end_date": "2026-07-01",
+        "loan_months": 6,
+        "min_payment_till_end": 0
+      },
+      {
+        "priority": 6,
+        "source": "Citi Diamond",
+        "source_details": "Introductory Rate Expires 07/2027",
+        "total_loan": 11000,
+        "fees_paid": 320,
+        "net_received": 10680,
+        "loan_end_date": "2026-11-01",
+        "loan_months": 11,
+        "min_payment_till_end": 150
+      },
+      {
+        "priority": 7,
+        "source": "Discover",
+        "source_details": "Discover Loan 4% of each transaction until 1/27/26",
+        "total_loan": 9299,
+        "fees_paid": 358,
+        "net_received": 8941,
+        "loan_end_date": "2026-12-01",
+        "loan_months": 12,
+        "min_payment_till_end": 150
+      },
+      {
+        "priority": 8,
+        "source": "Bank of America",
+        "source_details": "Bank of America 4% of each transaction Jan 08, 2026",
+        "total_loan": 32084,
+        "fees_paid": 1234,
+        "net_received": 30850,
+        "loan_end_date": "2027-04-01",
+        "loan_months": 15,
+        "min_payment_till_end": 150
+      },
+      {
+        "priority": 9,
+        "source": "US Bank",
+        "source_details": "1.5 years Introductory Rate Expires 07/2027",
+        "total_loan": 17000,
+        "fees_paid": 347,
+        "net_received": 16653,
+        "loan_end_date": "2027-07-01",
+        "loan_months": 18,
+        "min_payment_till_end": 150
+      }
+    ],
+    "totals": {
+      "total_loan_amount": 115439,
+      "total_fees_paid": 2516,
+      "total_net_received": 112923,
+      "total_min_payment_per_month": 1050
+    }
+  }
